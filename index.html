@@ -1,12 +1,346 @@
 <!DOCTYPE html>
 <html lang="es">
-<head> 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cómo funciona la fotosíntesis - MiTube</title>
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="author"
+          content="ANGEL NUNEZ - 8-1014-1150">
+
+    <meta name="description"
+          content="YOUTUBE TEMU es una página de reproducción de videos donde puedes aprender HTML5, consultar videos sugeridos y dejar comentarios.">
+
+    <title>Aprendiendo HTML5 - YOUTUBE TEMU</title>
 </head>
+
 <body>
 
- 
+    <!-- ENCABEZADO -->
+    <header>
+
+        <a href="#">
+            <img
+                src="temu.png"
+                alt="Logo de YOUTUBE TEMU"
+                width="120">
+        </a>
+
+        <h2>YOUTUBE TEMU</h2>
+
+        <!-- Buscador -->
+        <form action="#" role="search">
+
+            <input
+                type="search"
+                name="q"
+                placeholder="Buscar"
+                required>
+
+            <button type="submit">Buscar</button>
+
+        </form>
+
+        <!-- Navegación -->
+        <nav>
+
+            <ul>
+                <li>
+                    <a href="#">Inicio</a>
+                </li>
+
+                <li>
+                    <a href="#">Suscripciones</a>
+                </li>
+
+                <li>
+                    <a href="#">Mi biblioteca</a>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section>
+
+            <iframe
+                width="640"
+                height="360"
+                src="https://www.youtube.com/embed/vWHd-xHPes8"
+                title="Video de los picapiedras cap 7"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+            <h1>Los picapiedras cap 7</h1>
+
+
+            <p>
+                <span>1000 visualizaciones</span>
+                •
+                <time datetime="2026-08-20">
+                    09 de septiembre de 2026
+                </time>
+            </p>
+
+
+       
+            <div>
+
+                <img
+                    src="https://picsum.photos/48/48"
+                    alt="Avatar del canal Aprende HTML"
+                    width="48">
+
+                <p>Aprende HTML</p>
+
+                <button type="button">
+                    Suscribirse
+                </button>
+
+            </div>
+
+
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima blanditiis rem cupiditate id quaerat architecto ipsam s
+                oluta perspiciatis! Animi quos laudantium voluptas nostrum voluptates aliquam delectus cupiditate ex natus ut.
+            </p>
+
+            <button type="button">Me gusta</button>
+            <button type="button">Compartir</button>
+
+        </section>
+
+
+        <!-- SECCIÓN DE COMENTARIOS -->
+        <section>
+
+            <h2>Comentarios</h2>
+
+
+            <!-- Formulario de comentarios -->
+            <form action="#">
+
+                <label for="comentario">
+                    Escribe un comentario:
+                </label>
+
+                <br>
+
+                <textarea
+                    id="comentario"
+                    name="comentario"
+                    rows="3"
+                    placeholder="Agrega un comentario público..."
+                    required></textarea>
+
+                <br>
+
+                <button type="submit">
+                    Comentar
+                </button>
+
+            </form>
+
+
+            <!-- Comentario 1 -->
+            <article>
+
+                <img
+                    src="https://picsum.photos/40/40?random=1"
+                    alt="Avatar de Juan"
+                    width="40">
+
+                <p>
+                    <strong>Juan</strong>
+                </p>
+
+                <time datetime="2026-08-21">
+                    21 de agosto de 2026
+                </time>
+
+                <p>
+                    Muy buen video. La explicación de HTML5
+                    es bastante clara.
+                </p>
+
+            </article>
+
+
+            <!-- Comentario 2 -->
+            <article>
+
+                <img
+                    src="https://picsum.photos/40/40?random=2"
+                    alt="Avatar de Maria"
+                    width="40">
+
+                <p>
+                    <strong>Maria</strong>
+                </p>
+
+                <time datetime="2026-08-22">
+                    22 de agosto de 2026
+                </time>
+
+                <p>
+                    Me gustó mucho la explicación.
+                    Ahora entiendo mejor la estructura HTML.
+                </p>
+
+            </article>
+
+
+            <!-- Comentario 3 -->
+            <article>
+
+                <img
+                    src="https://picsum.photos/40/40?random=3"
+                    alt="Avatar de Carlos"
+                    width="40">
+
+                <p>
+                    <strong>Carlos</strong>
+                </p>
+
+                <time datetime="2026-08-23">
+                    23 de agosto de 2026
+                </time>
+
+                <p>
+                    Excelente contenido para comenzar
+                    a aprender desarrollo web.
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <aside>
+
+        <h2>Videos sugeridos</h2>
+
+        <article>
+
+            <a href="#">
+
+                <img
+                    src="https://picsum.photos/168/95?random=10"
+                    alt="Miniatura del video Aprende CSS"
+                    width="168">
+
+                <h3>Aprende CSS</h3>
+
+                <p>Aprende CSS desde cero.</p>
+
+            </a>
+
+        </article>
+
+        <article>
+
+            <a href="#">
+
+                <img
+                    src="https://picsum.photos/168/95?random=11"
+                    alt="Miniatura del video Aprende JavaScript"
+                    width="168">
+
+                <h3>Aprende JavaScript</h3>
+
+                <p>Introducción a JavaScript.</p>
+
+            </a>
+
+        </article>
+
+
+        <article>
+
+            <a href="#">
+
+                <img
+                    src="https://picsum.photos/168/95?random=12"
+                    alt="Miniatura del video Crear una página web"
+                    width="168">
+
+                <h3>Crear una página web</h3>
+
+                <p>
+                    Aprende a crear tu primera página web.
+                </p>
+
+            </a>
+
+        </article>
+
+
+        <!-- Video sugerido 4 -->
+        <article>
+
+            <a href="#">
+
+                <img
+                    src="https://picsum.photos/168/95?random=13"
+                    alt="Miniatura del video Introducción a HTML"
+                    width="168">
+
+                <h3>Introducción a HTML</h3>
+
+                <p>
+                    Conceptos fundamentales de HTML.
+                </p>
+
+            </a>
+
+        </article>
+
+    </aside>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <ul>
+
+            <li>
+                <a href="#">Acerca de</a>
+            </li>
+
+            <li>
+                <a href="#">Prensa</a>
+            </li>
+
+            <li>
+                <a href="#">Copyright</a>
+            </li>
+
+            <li>
+                <a href="#">Términos</a>
+            </li>
+
+            <li>
+                <a href="#">Privacidad</a>
+            </li>
+
+        </ul>
+
+        <p>
+            &copy; 2026 YOUTUBE TEMU
+        </p>
+
+    </footer>
+
 </body>
+
 </html>
