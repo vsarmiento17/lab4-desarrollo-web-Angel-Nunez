@@ -1,285 +1,178 @@
 <!DOCTYPE html>
-
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Moisés Pérez – 8-1005-2301">
-    <meta name="description" content="MiTube es un sitio web para reproducir videos, consultar información de canales y compartir comentarios.">
-    <title>Video con titulo - MiTube</title>
+    <!-- REEMPLAZA CON TU NOMBRE REAL Y CÉDULA -->
+    <meta name="author" content="TU NOMBRE Y APELLIDO - TU CEDULA">
+    <meta name="description" content="Portal interactivo de reproducción de videos educativos y tutoriales de programación.">
+    <title>Aprende Desarrollo Web Moderno - StreamDev</title>
 </head>
-
 <body>
 
+    <!-- PARTE 2: ENCABEZADO Y BARRA DE NAVEGACIÓN -->
     <header>
-
         <a href="#">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS42Y1l475eO8_HsZKlbcEAZYSnp-jenuxl8ZgI5t3XlI0GEds0YfbDsikd&s=10" alt="Logo de MiTube" width="120">
+            <img src="https://picsum.photos/130/35" alt="Logotipo principal de la plataforma StreamDev" width="130">
         </a>
-
+        
         <form action="#" role="search">
-
-            <input
-                type="search"
-                name="q"
-                placeholder="Buscar"
-                required
-            >
-
+            <input type="search" name="q" placeholder="Buscar videos, cursos o canales..." required>
             <button type="submit">Buscar</button>
-
         </form>
 
         <nav>
             <ul>
                 <li><a href="#">Inicio</a></li>
+                <li><a href="#">Explorar</a></li>
                 <li><a href="#">Suscripciones</a></li>
-                <li><a href="#">Mi biblioteca</a></li>
+                <li><a href="#">Guardados</a></li>
             </ul>
         </nav>
-
     </header>
 
+    <!-- PARTE 3 Y 4: CONTENIDO PRINCIPAL Y COMENTARIOS -->
     <main>
-
+        <!-- Sección del Reproductor de Video e Información del Canal -->
         <section>
-
-            <iframe
-                width="640"
-                height="360"
-                src="https://www.youtube.com/embed/9Pji1lPzqL0"
-                title="Video de MiTube"
-                allowfullscreen>
-            </iframe>
-
-            <h1>Tutorial facil y rapido de Assembly</h1>
-
+            <iframe width="640" height="360" src="https://www.youtube.com/embed/L3oOldviA24" title="Reproductor de video interactivo" allowfullscreen></iframe>
+            
+            <h1>Aprende Desarrollo Web desde Cero</h1>
+            
             <p>
-                <span>125,000 vistas</span>
-                • Publicado el
-                <time datetime="2026-08-20">20 de agosto de 2026</time>
+                <span>32,890 visualizaciones</span> • 
+                <time datetime="2026-09-01">1 de septiembre de 2026</time>
             </p>
 
             <div>
-
-                <img
-                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ-J-TNM_sZ9QgaUtJtmhkZBDbWEFzRbEMQ42xDe081A&s=10"
-                    alt="Nombre del canal"
-                    width="48"
-                >
-
-                <p>CyberChannel</p>
-
-                <button type="button">Suscribirse</button>
-
+                <img src="https://picsum.photos/50/50?random=11" alt="Fotografía de perfil del canal Academia Dev" width="50">
+                <span>Academia Dev</span>
+                <button type="button">Suscribirme</button>
             </div>
 
-            <p>
-                En este video vamos a programar con Assembly facil y rapido.
-            </p>
-
+            <p>Guía práctica sobre los conceptos fundamentales de Maquetación Web, etiquetas semánticas y buenas prácticas de desarrollo.</p>
         </section>
 
+        <!-- Sección de Comentarios -->
         <section>
+            <h2>Comunidad y Comentarios</h2>
 
-            <h2>Comentarios</h2>
-
-            <form action="#">
-
-                <label for="comentario">
-                    Escribe un comentario:
-                </label>
-
-                <br>
-
-                <textarea
-                    id="comentario"
-                    name="comentario"
-                    rows="3"
-                    placeholder="Agrega un comentario público..."
-                    required>
-                </textarea>
-
-                <br>
-
-                <button type="submit">Comentar</button>
-
+            <!-- Formulario de comentario -->
+            <form id="commentForm">
+                <label for="comentario">Escribe una respuesta o consulta:</label><br>
+                <textarea id="comentario" name="comentario" rows="3" placeholder="Añade un comentario a este video..." required></textarea><br>
+                <button type="submit">Publicar comentario</button>
             </form>
 
-            <article>
+            <!-- Lista donde se renderizan los comentarios -->
+            <div id="commentList">
+                <article>
+                    <img src="https://picsum.photos/40/40?random=12" alt="Foto de perfil de Mateo Gómez" width="40">
+                    <span>Mateo Gómez</span>
+                    <time datetime="2026-09-02">2 de septiembre de 2026</time>
+                    <p>Excelente explicación sobre la estructuración semántica de HTML5.</p>
+                </article>
 
-                <img
-                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwCk64HT8I2oXMyb8zSN2n90HvKa3GuW5eiGhOYCkp5g&s=10"
-                    alt="Avatar del usuario"
-                    width="48"
-                >
+                <article>
+                    <img src="https://picsum.photos/40/40?random=13" alt="Foto de perfil de Valentina Ríos" width="40">
+                    <span>Valentina Ríos</span>
+                    <time datetime="2026-09-03">3 de septiembre de 2026</time>
+                    <p>Me sirvió mucho para resolver las dudas sobre la etiqueta main y aside.</p>
+                </article>
 
-                <p>
-                    <strong>Juan Pérez</strong>
-                </p>
-
-                <time datetime="2026-08-21">
-                    21 de agosto de 2026
-                </time>
-
-                <p>
-                    Excelente video, me pareció muy interesante
-                    y fácil de entender.
-                </p>
-
-            </article>
-
-            <article>
-
-                <img
-                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnEBAWfy8lxUbZjvEqe58kIec2yCZFSukO-uxa8iH7Lw&s=10"
-                    alt="Avatar del usuario"
-                    width="48"
-                >
-
-                <p>
-                    <strong>María González</strong>
-                </p>
-
-                <time datetime="2026-08-22">
-                    22 de agosto de 2026
-                </time>
-
-                <p>
-                    Muy buena explicación. Espero que publiquen
-                    más videos sobre este tema.
-                </p>
-
-            </article>
-
-            <article>
-
-                <img
-                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXcIB-W2n5nsWUwzndyiZhc6w1DWkQiiI5fGP0hv9-Ug&s=10"
-                    alt="Avatar del usuario"
-                    width="48"
-                >
-
-                <p>
-                    <strong>Carlos Rodríguez</strong>
-                </p>
-
-                <time datetime="2026-08-23">
-                    23 de agosto de 2026
-                </time>
-
-                <p>
-                    Me gustó mucho el contenido del video.
-                    La información fue bastante útil.
-                </p>
-
-            </article>
-
+                <article>
+                    <img src="https://picsum.photos/40/40?random=14" alt="Foto de perfil de Andrés Mendoza" width="40">
+                    <span>Andrés Mendoza</span>
+                    <time datetime="2026-09-04">4 de septiembre de 2026</time>
+                    <p>Contenido de gran calidad, muy claro todo.</p>
+                </article>
+            </div>
         </section>
-
     </main>
 
+    <!-- PARTE 5: PANEL DE VIDEOS SUGERIDOS -->
     <aside>
-
-        <h2>Videos sugeridos</h2>
+        <h2>Recomendaciones para ti</h2>
 
         <article>
-
             <a href="#">
-                <img
-                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5EvXYgafExbrFEiSCDL63Sdnh1S8B2-FlRyme83bPpQ&s=10"
-                    alt="Miniatura del video 1"
-                    width="168"
-                >
+                <img src="https://picsum.photos/168/94?random=15" alt="Miniatura del video de maquetación CSS" width="168">
             </a>
-
-            <h3>Introducción a la tecnología</h3>
-
-            <p>MiTube Tecnología</p>
-
+            <h3>Dominando la Maquetación con CSS Grid</h3>
+            <p>Academia Dev</p>
         </article>
 
         <article>
-
             <a href="#">
-                <img
-                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDMwbWVu7cTa9dBzwCnK3BC8HbPB6eaTtzIL59Re3KZw&s=10"
-                    alt="Miniatura del video 2"
-                    width="168"
-                >
+                <img src="https://picsum.photos/168/94?random=16" alt="Miniatura del curso de Flexbox" width="168">
             </a>
-
-            <h3>Conceptos básicos de informática</h3>
-
-            <p>Aprende Tecnología</p>
-
+            <h3>Diseño Responsivo con Flexbox</h3>
+            <p>Diseño Web Hoy</p>
         </article>
 
         <article>
-
             <a href="#">
-                <img
-                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBLoh1OLTIm_CemZixaMvN4dJeGaJNdMHeeGM3FFFzqg&s=10"
-                    alt="Miniatura del video 3"
-                    width="168"
-                >
+                <img src="https://picsum.photos/168/94?random=17" alt="Miniatura del video de comandos en la terminal" width="168">
             </a>
-
-            <h3>Consejos para usar Internet</h3>
-
-            <p>Tech Channel</p>
-
+            <h3>Comandos Básicos de Terminal y Git</h3>
+            <p>Code Tech</p>
         </article>
 
         <article>
-
             <a href="#">
-                <img
-                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsbgknnbDdedp3Zp1et4f388zPAkZIAJK6LmtPVfgyBw&s=10"
-                    alt="Miniatura del video 4"
-                    width="168"
-                >
+                <img src="https://picsum.photos/168/94?random=18" alt="Miniatura del tutorial de optimización web" width="168">
             </a>
-
-            <h3>Seguridad informática para principiantes</h3>
-
-            <p>CyberTech</p>
-
+            <h3>Optimización y Accesibilidad Web</h3>
+            <p>Frontend Master</p>
         </article>
-
     </aside>
 
+    <!-- PARTE 6: PIE DE PÁGINA -->
     <footer>
-
         <ul>
-
-            <li>
-                <a href="#">Acerca de</a>
-            </li>
-
-            <li>
-                <a href="#">Prensa</a>
-            </li>
-
-            <li>
-                <a href="#">Copyright</a>
-            </li>
-
-            <li>
-                <a href="#">Términos</a>
-            </li>
-
-            <li>
-                <a href="#">Privacidad</a>
-            </li>
-
+            <li><a href="#">Acerca de la plataforma</a></li>
+            <li><a href="#">Centro de ayuda</a></li>
+            <li><a href="#">Políticas de privacidad</a></li>
+            <li><a href="#">Términos del servicio</a></li>
         </ul>
-
-        <p>&copy; 2026 MiTube</p>
-
+        <p>&copy; 2026 StreamDev. Todos los derechos reservados.</p>
     </footer>
 
-</body>
+    <!-- SCRIPT DE INTERACCIÓN DE COMENTARIOS -->
+    <script>
+        const form = document.getElementById('commentForm');
+        const commentList = document.getElementById('commentList');
 
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const textarea = document.getElementById('comentario');
+            const commentText = textarea.value.trim();
+
+            if (commentText === '') return;
+
+            const today = new Date();
+            const dateISO = today.toISOString().split('T')[0];
+            const dateFormatted = today.toLocaleDateString('es-ES', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+
+            const randomAvatarId = Math.floor(Math.random() * 50) + 20;
+
+            const newComment = document.createElement('article');
+            newComment.innerHTML = `
+                <img src="https://picsum.photos/40/40?random=${randomAvatarId}" alt="Foto de perfil de usuario invitado" width="40">
+                <span>Usuario Invitado</span>
+                <time datetime="${dateISO}">${dateFormatted}</time>
+                <p>${commentText}</p>
+            `;
+
+            commentList.prepend(newComment);
+            textarea.value = '';
+        });
+    </script>
+
+</body>
 </html>
